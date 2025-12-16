@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: demo-service-6
+  description: demo-service-6
+  annotations:
+    github.com/project-slug: ram-git-dev/demo-service-6
+    backstage.io/techdocs-ref: dir:.
+    backstage.io/kubernetes-id: demo-service-6
+    argocd/app-name: demo-service-6
+spec:
+  type: service
+  lifecycle: experimental
+  owner: user:default/ram-git-dev
+  
+  dependsOn:
+    - resource:demo-service-6-db
+  
